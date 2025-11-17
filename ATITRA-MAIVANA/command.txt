@@ -1,0 +1,21 @@
+ykot	3	Analamanga	Diana	07J04H30M37S	90000
+pc1	1
+pc2	1
+pc3	1
+ykot	3	Analamanga	Diana	06J04H30M37S	90000
+pc4	1
+pc5	1
+pc6	1
+ykot	3	Analamanga	Diana	06J13H30M37S	90000
+pc7	1
+pc8	1
+pc9	1
+ykot	3	Diana	Sava	06J19H18M20S	60000
+pc10	1
+pc11	1
+pc12	1
+ykot	1	Diana	Sava	06J19H20M37S	20000
+pc13	1
+ykot	2	Analamanga	Diana	07J09H29M57S	60000
+PC14	1
+pc15	1
